@@ -452,10 +452,10 @@ export default async function ServicioPage({ params }: PageProps) {
                   Antes vs. Después
                 </span>
                 <h2 className="mt-6 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-                  Cambios reales, números reales
+                  Qué cambia en tu día a día
                 </h2>
                 <p className="mx-auto mt-4 max-w-2xl text-lg text-white/55">
-                  Ranges típicos basados en datos de PYMES en México que usan INDEXA.
+                  Cómo suele trabajar un negocio sin esta herramienta y cómo trabaja con ella.
                 </p>
               </div>
 
