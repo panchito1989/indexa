@@ -40,12 +40,12 @@ const faq = [
   {
     pregunta: "¿Cuánto tarda en dar resultados la publicidad digital?",
     respuesta:
-      "Los anuncios pagados son la forma más rápida de generar clientes: típicamente verás los primeros leads en 7–14 días después de lanzar campañas. La publicidad de Meta (Facebook + Instagram) suele dar tracción en 5–10 días con $200–500 MXN/día de presupuesto. Google Ads de búsqueda local da resultados en 3–7 días para queries con alta intención (ej. 'plomero urgente CDMX'). El primer mes es de aprendizaje del algoritmo; del segundo mes en adelante el costo por lead baja 30–50%.",
+      "Los anuncios pueden recibir clics desde que la plataforma los aprueba, pero las primeras semanas suelen ser las más caras porque la cuenta todavía no tiene datos. En la cuenta real de Google Ads que publicamos (servicio de electrodomésticos en CDMX), cada contacto costó $343 MXN en los primeros nueve días y $159 MXN en el primer mes completo. No es una garantía: depende del giro, la zona y la página a la que llega el clic.",
   },
   {
     pregunta: "¿Qué presupuesto de publicidad necesita un negocio pequeño?",
     respuesta:
-      "Para una PYME local que arranca recomendamos empezar con $200–500 MXN/día (entre $6,000–$15,000 MXN/mes) repartidos entre Meta Ads y Google. Con ese presupuesto un negocio típico recibe 30–80 leads cualificados al mes en una zona urbana de México. Si tu ticket promedio es alto ($5,000+ por venta), conviene subir el presupuesto a $1,000–2,000 MXN/día para escalar más rápido. Negocios con tickets bajos ($100–500) pueden empezar con $100 MXN/día.",
+      "Para una PYME local que arranca recomendamos empezar con $200–500 MXN/día (entre $6,000–$15,000 MXN/mes) repartidos entre Meta Ads y Google. Como referencia real, una cuenta que administramos en CDMX invirtió $15,414 MXN en agosto de 2026 y recibió 97 contactos; la tuya puede costar más o menos. Si tu ticket promedio es alto ($5,000+ por venta), conviene subir el presupuesto a $1,000–2,000 MXN/día para escalar más rápido. Negocios con tickets bajos ($100–500) pueden empezar con $100 MXN/día.",
   },
   {
     pregunta: "¿INDEXA hace creatividades (imágenes y videos) para los anuncios?",
@@ -65,7 +65,7 @@ const faq = [
   {
     pregunta: "¿Trabajan con publicidad para mi industria específica?",
     respuesta:
-      "Sí. INDEXA tiene plantillas de campañas pre-optimizadas y casos comprobados en: restaurantes, dentistas y consultorios médicos, talleres mecánicos, abogados, contadores, ecommerce, salones de belleza, gimnasios, inmobiliarias, escuelas, agencias de viajes y servicios para el hogar (plomeros, electricistas, cleaning). Si tu industria no aparece, igual funciona — la IA aprende de tu cuenta y optimiza desde la primera semana.",
+      "Sí. INDEXA tiene plantillas de campañas para: restaurantes, dentistas y consultorios médicos, talleres mecánicos, abogados, contadores, ecommerce, salones de belleza, gimnasios, inmobiliarias, escuelas, agencias de viajes y servicios para el hogar (plomeros, electricistas, cleaning). Si tu industria no aparece, igual funciona — la IA aprende de tu cuenta y optimiza desde la primera semana.",
   },
   {
     pregunta: "¿Manejan publicidad para empresas en CDMX, Guadalajara y Monterrey?",

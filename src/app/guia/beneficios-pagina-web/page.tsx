@@ -124,7 +124,7 @@ export default function GuiaBeneficiosPaginaWeb() {
           <h2>¿Por qué tu negocio necesita una página web en 2026?</h2>
           <p>
             En México, <strong>más de 100 millones de personas tienen acceso a internet</strong>
-            y el 85% de los consumidores investigan en línea antes de comprar un producto
+            y muchas buscan en línea antes de comprar un producto
             o contratar un servicio. Si tu negocio no aparece en Google, simplemente
             no existes para la mayoría de tus clientes potenciales.
           </p>
@@ -136,8 +136,7 @@ export default function GuiaBeneficiosPaginaWeb() {
 
           <h2>1. Credibilidad y confianza instantánea</h2>
           <p>
-            El <strong>75% de los consumidores juzgan la credibilidad de un negocio
-            por su sitio web</strong>. Un sitio profesional con diseño moderno, certificado
+            <strong>Tu sitio web suele ser la primera impresión de tu negocio</strong>. Un sitio profesional con diseño moderno, certificado
             SSL (el candado verde en la barra de navegación) y datos de contacto claros
             genera confianza inmediata. Sin página web, muchos clientes potenciales
             simplemente no te tomarán en serio.
@@ -153,8 +152,7 @@ export default function GuiaBeneficiosPaginaWeb() {
             Tu negocio físico cierra por la noche, pero tu página web trabaja sin
             descanso. Los clientes pueden conocer tus servicios, ver tu galería de
             trabajo, leer tus horarios y contactarte por WhatsApp en cualquier momento.
-            Muchos negocios reportan que <strong>entre el 30% y 50% de sus contactos
-            nuevos llegan fuera del horario laboral</strong>.
+            <strong>Quien te busca fuera de tu horario</strong> también puede dejarte un mensaje.
           </p>
 
           <h2>3. Apareces en Google (SEO local)</h2>

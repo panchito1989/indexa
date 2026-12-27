@@ -155,7 +155,7 @@ const indexaUsaAggregateOffer = {
   highPrice: "1997",
   priceCurrency: "USD",
   offerCount: "3",
-  priceValidUntil: "2026-12-31",
+  priceValidUntil: "2027-12-31",
 } as const;
 
 /**

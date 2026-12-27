@@ -80,9 +80,8 @@ export default function GuiaPresenciaDigital() {
           <p>
             La presencia digital es la suma de todos los canales donde tu negocio
             existe en internet: sitio web, redes sociales, Google Maps, directorios
-            y plataformas de reseñas. Según datos del INEGI, <strong>más del 70%
-            de los consumidores mexicanos buscan productos y servicios en Google
-            antes de comprar</strong>. Si tu negocio no aparece, estás perdiendo
+            y plataformas de reseñas. <strong>Mucha gente busca en Google
+            antes de comprar o contratar</strong>. Si tu negocio no aparece, estás perdiendo
             ventas frente a competidores que sí tienen presencia digital.
           </p>
           <p>

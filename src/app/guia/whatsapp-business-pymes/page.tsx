@@ -118,13 +118,13 @@ export default function GuiaWhatsAppBusiness() {
             preferido para contactar negocios, hacer preguntas y solicitar cotizaciones.
           </p>
           <p>
-            Los datos son contundentes:
+            Para una PYME tiene ventajas claras:
           </p>
           <ul>
-            <li><strong>68% de los consumidores mexicanos</strong> prefieren contactar negocios por WhatsApp antes que por teléfono</li>
-            <li><strong>Las tasas de apertura de WhatsApp superan el 98%</strong>, contra 20% del email</li>
-            <li><strong>El tiempo promedio de respuesta</strong> en WhatsApp es 90 segundos vs 12 horas por email</li>
-            <li>Los negocios con WhatsApp integrado en su web reportan <strong>hasta 3x más contactos</strong></li>
+            <li>Tu cliente <strong>ya lo usa</strong>: no tiene que instalar nada ni crear una cuenta</li>
+            <li>La conversación <strong>queda guardada</strong>, así que puedes retomarla días después</li>
+            <li>Puedes mandar <strong>fotos, ubicación y cotizaciones</strong> en el mismo chat</li>
+            <li>Desde tu página web, el contacto está <strong>a un toque</strong></li>
           </ul>
 
           <h2>WhatsApp personal vs WhatsApp Business: diferencias clave</h2>
@@ -231,8 +231,8 @@ export default function GuiaWhatsAppBusiness() {
 
           <h3>1. Responde rápido (máximo 5 minutos)</h3>
           <p>
-            El <strong>78% de los clientes compran al negocio que responde primero</strong>.
-            Si tardas horas en responder, es probable que tu cliente potencial ya haya
+            <strong>Quien responde primero tiene ventaja</strong>, porque muchos clientes
+            escriben a varios negocios a la vez. Si tardas horas en responder, es probable que tu cliente potencial ya haya
             contactado a tu competencia. Configura notificaciones y respuestas rápidas
             para mantener tiempos de respuesta bajos.
           </p>

@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ResultadosReales from "@/components/ResultadosReales";
 import { buildAgenciaPageGraph, SITE_URL } from "@/lib/agenciaSeoSchemas";
 
 const PAGE_PATH = "/agencia-google-ads";
 
 export const metadata: Metadata = {
-  title: "Agencia de Google Ads en México para PYMES",
+  title: "Agencia de Google Ads en México: precios y caso real",
   description:
-    "Agencia de Google Ads para PYMES en México: campañas de búsqueda, Maps y Display optimizadas con IA y leads a WhatsApp. Sin contratos, $699 MXN/mes.",
+    "Agencia de Google Ads para PYMES en México. Opérala tú con IA por $699 MXN/mes o cotiza la administración. Caso real: 97 contactos a $159 MXN.",
   keywords: [
     "agencia google ads",
     "google ads agencia",
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Agencia de Google Ads en México — INDEXA",
     description:
-      "Aparece primero en Google. Campañas de búsqueda, Maps y Display optimizadas por IA. Leads a tu WhatsApp.",
+      "Opera tus campañas con IA o deja que las administremos. Con cifras de una cuenta real en CDMX.",
     url: `${SITE_URL}${PAGE_PATH}`,
     locale: "es_MX",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
@@ -37,43 +38,62 @@ const faq = [
   {
     pregunta: "¿Qué hace una agencia de Google Ads?",
     respuesta:
-      "Una agencia de Google Ads se especializa en crear y administrar campañas de publicidad pagada dentro del ecosistema de Google: anuncios en resultados de búsqueda (Search), en Google Maps (Local), en YouTube, en la red Display (banners) y en Performance Max. Sus tareas típicas incluyen investigación de keywords, escritura de anuncios, configuración de extensiones, gestión de pujas, optimización de páginas de destino y reportes de ROAS. INDEXA es una agencia de Google Ads con IA que automatiza el 80% del trabajo y entrega leads directos a WhatsApp por $699 MXN/mes (plan único, todo incluido).",
+      "Una agencia de Google Ads se especializa en crear y administrar campañas de publicidad pagada dentro del ecosistema de Google: anuncios en resultados de búsqueda (Search), en Google Maps (Local), en YouTube, en la red Display (banners) y en Performance Max. Sus tareas típicas incluyen investigación de keywords, escritura de anuncios, configuración de extensiones, gestión de pujas, optimización de páginas de destino y reportes de ROAS. En INDEXA puedes hacerlo tú con la plataforma y su asistente de IA, o contratar que nosotros operemos la cuenta.",
   },
   {
     pregunta: "¿Cuánto cobra una agencia de Google Ads en México?",
     respuesta:
-      "El fee típico de una agencia de Google Ads en México va de $5,000 a $30,000 MXN/mes según el tamaño de la cuenta y el número de campañas. Algunas agencias cobran un porcentaje del gasto en anuncios (10–20%). INDEXA cobra un fee fijo de $699 MXN/mes con su plan único todo incluido (plataforma + setup + optimización con IA); el presupuesto de anuncios va directo a Google Ads y tú lo controlas. Total realista para una PYME: $5,000–$15,000 MXN/mes incluyendo INDEXA + presupuesto de Google Ads.",
+      "Hay tres esquemas comunes: una tarifa mensual fija, un porcentaje de la inversión en anuncios o una mezcla de ambos. En INDEXA la plataforma cuesta $699 MXN al mes y la operas tú con ayuda de la IA. Que nosotros administremos la cuenta es un servicio aparte, que se cotiza según tu inversión. En los dos casos, el presupuesto de anuncios se lo pagas directo a Google.",
   },
   {
     pregunta: "¿Cuánto presupuesto necesito para hacer Google Ads?",
     respuesta:
-      "Para una PYME local en México recomendamos empezar con $200–500 MXN/día ($6,000–$15,000 MXN/mes). El costo por clic en Google Ads México varía: keywords genéricos ($5–25 MXN/clic), keywords competitivos como 'abogado' o 'plomero urgente' ($30–80 MXN/clic), keywords muy nicho ($1–10 MXN/clic). Con $300 MXN/día y un nicho normal típicamente recibes 30–80 leads cualificados al mes. INDEXA ajusta automáticamente las pujas y palabras clave para minimizar el costo por lead.",
+      "Depende del costo por clic en tu giro y tu ciudad. Como referencia real, un centro de servicio de electrodomésticos en CDMX y Estado de México que administramos invirtió $15,414 MXN en agosto de 2026 y recibió 97 contactos por WhatsApp o llamada, a $159 MXN cada uno. En sus primeros nueve días había pagado $343 MXN por contacto. Tu cuenta puede costar más o menos.",
   },
   {
     pregunta: "¿Cuánto tarda en dar resultados Google Ads?",
     respuesta:
-      "Google Ads es la forma más rápida de generar tráfico inmediato. Las campañas de Search activas empiezan a recibir clics en cuestión de horas y los primeros leads suelen llegar en 3–7 días. El primer mes es de aprendizaje del algoritmo (ajusta pujas, identifica horarios y demografía); del segundo mes en adelante el costo por lead baja típicamente 30–50%. Para SEO orgánico se necesitan 3–6 meses, así que Google Ads es la opción ideal para resultados inmediatos mientras tu SEO crece.",
+      "Los anuncios de búsqueda pueden recibir clics desde que Google los aprueba, pero las primeras semanas suelen ser las más caras porque la cuenta todavía no tiene datos. En la cuenta real que publicamos, el costo por contacto fue de $343 MXN en los primeros nueve días y de $159 MXN en el primer mes completo. No es una garantía: depende del giro, la zona y la página a la que llega el clic.",
   },
   {
     pregunta: "¿INDEXA configura las campañas o lo tengo que hacer yo?",
     respuesta:
-      "INDEXA configura todo por ti. Durante el onboarding, conectas tu cuenta de Google Ads (o te ayudamos a abrirla), nos das información de tu negocio, servicios y zona, y la IA arma las primeras campañas en menos de 24 horas. Después la IA optimiza solas las pujas, palabras clave y horarios. Tú solo recibes los leads en WhatsApp y revisas el dashboard cuando quieras ver métricas (costo por lead, conversiones, ROAS).",
+      "Tú eliges. Con la plataforma ($699 MXN al mes) conectas tu cuenta y creas y ajustas las campañas con el asistente de IA. Si prefieres no operarla, contratas la administración: nosotros armamos la estructura, los anuncios, la medición y la optimización semanal, y se cotiza según tu inversión.",
   },
   {
     pregunta: "¿Qué tipo de campañas de Google Ads incluye INDEXA?",
     respuesta:
-      "INDEXA configura las cinco campañas principales según tu negocio: (1) Search — anuncios de texto cuando alguien busca tu servicio; (2) Maps / Local — aparece en Google Maps cuando buscan 'cerca de mí'; (3) Display — banners en sitios de la red de Google; (4) YouTube — videos cortos en pre-roll; (5) Performance Max — campaña automatizada que cubre todos los canales. El plan único de INDEXA ($699 MXN/mes, todo incluido) cubre los 5 tipos según lo que tu negocio necesite.",
+      "Las principales son: Search, anuncios de texto cuando alguien busca tu servicio; Performance Max, que reparte el presupuesto entre los canales de Google; Display, banners en sitios y apps; YouTube, video; y Shopping, para tiendas en línea. Para un negocio de servicio local solemos empezar por Search, porque llega a quien ya está buscando.",
   },
   {
     pregunta: "¿Funciona Google Ads para mi industria?",
     respuesta:
-      "Google Ads funciona en prácticamente todas las industrias B2C y B2B en México. Las industrias con mejor ROAS típicamente son: servicios de emergencia (plomeros, electricistas, mecánicos, cerrajeros), servicios profesionales (abogados, contadores, médicos, dentistas), servicios para el hogar (cleaning, landscaping, remodelaciones), ecommerce, y educación. Las que requieren más estrategia son productos de alto ticket B2B y servicios muy nicho. INDEXA tiene plantillas pre-optimizadas para 15+ industrias.",
+      "Funciona mejor cuando la gente ya busca lo que vendes: reparaciones, urgencias, salud, servicios legales o contables. Si tu producto es nuevo y nadie lo busca todavía, suele convenir empezar por Meta o TikTok, donde se genera el interés. Antes de invertir conviene revisar cuántas búsquedas tiene tu servicio en tu zona.",
   },
   {
     pregunta: "¿Puedo seguir usando mi cuenta de Google Ads existente?",
     respuesta:
       "Sí. INDEXA se conecta a tu cuenta de Google Ads existente vía API oficial. Conservas el historial, las conversiones y los datos previos. Si nunca has usado Google Ads, te ayudamos a crear la cuenta durante el onboarding (toma 15 minutos). Si ya tenías una agencia, puedes migrar a INDEXA sin perder datos — simplemente le retiras acceso a la agencia anterior y nos das acceso a nosotros.",
   },
+  {
+    pregunta: "¿Atienden fuera de CDMX, por ejemplo en Monterrey, Querétaro o Puebla?",
+    respuesta:
+      "Sí. El servicio es 100% en línea y las campañas se segmentan por ciudad, código postal o radio alrededor de tu negocio, así que da igual en qué estado estés. El caso real que publicamos es de CDMX y Estado de México; todavía no tenemos casos publicados de otras ciudades.",
+  },
+];
+
+const opciones = [
+  { tema: "Quién opera la cuenta", plataforma: "Tú, con el asistente de IA", administracion: "El equipo de INDEXA" },
+  { tema: "Precio", plataforma: "$699 MXN al mes", administracion: "Se cotiza según tu inversión" },
+  { tema: "Presupuesto de anuncios", plataforma: "Lo pagas directo a Google", administracion: "Lo pagas directo a Google" },
+  { tema: "Tiempo que te pide", plataforma: "Revisar y aprobar cambios", administracion: "Leer el reporte y atender los contactos" },
+  { tema: "Te conviene si…", plataforma: "Quieres controlar la cuenta y gastar menos", administracion: "Ya gastaste sin resultados o no tienes tiempo" },
+];
+
+const guiasRelacionadas = [
+  { href: "/guia/cuanto-gastar-en-google-ads-negocio-local", texto: "Cuánto presupuesto necesita un negocio local" },
+  { href: "/guia/administrar-google-ads-yo-mismo-o-contratar", texto: "¿Administrarlo tú o contratar a alguien?" },
+  { href: "/guia/que-es-roas-cpl-cpc-explicado-simple", texto: "Qué significan ROAS, CPL y CPC" },
 ];
 
 const tiposCampana = [
@@ -81,7 +101,7 @@ const tiposCampana = [
   { titulo: "Maps / Local", desc: "Aparece en Google Maps cuando buscan 'cerca de mí'.", emoji: "📍" },
   { titulo: "Display", desc: "Banners en sitios web y apps de la red de Google.", emoji: "🖼️" },
   { titulo: "YouTube", desc: "Videos cortos en pre-roll y mid-roll.", emoji: "🎬" },
-  { titulo: "Performance Max", desc: "Campaña automatizada que cubre los 5 canales.", emoji: "⚡" },
+  { titulo: "Performance Max", desc: "Campaña automatizada que reparte el presupuesto entre los canales de Google.", emoji: "⚡" },
   { titulo: "Shopping", desc: "Para ecommerce: tus productos arriba en Google.", emoji: "🛒" },
 ];
 
@@ -91,7 +111,7 @@ export default function AgenciaGoogleAdsPage() {
     serviceType: "Google Ads, campañas de búsqueda, Maps, Display, YouTube y Performance Max",
     pagePath: PAGE_PATH,
     description:
-      "INDEXA es la agencia de Google Ads con IA para PYMES en México. Campañas de Search, Maps, Display y Performance Max optimizadas automáticamente. Leads directos a WhatsApp.",
+      "Agencia de Google Ads para PYMES en México: plataforma con asistente de IA para operar tus campañas, o administración de la cuenta por el equipo de INDEXA.",
     audienceType: "PYMES y negocios en México que necesitan publicidad pagada en Google",
     faq,
   });
@@ -124,16 +144,16 @@ export default function AgenciaGoogleAdsPage() {
             </div>
 
             <h1 className="mx-auto max-w-4xl text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">
-              Agencia de Google Ads{" "}
+              Agencia de Google Ads en México{" "}
               <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-300 bg-clip-text text-transparent">
-                que aparece arriba
+                para PYMES
               </span>
             </h1>
 
             <p className="mx-auto mt-7 max-w-3xl text-lg leading-relaxed text-white/70 sm:text-xl">
-              Cuando alguien busca tu servicio en Google, apareces tú primero. Campañas de Search, Maps, Display y
-              Performance Max optimizadas por IA. Leads directos a tu WhatsApp por{" "}
-              <span className="font-semibold text-white">$699 MXN/mes</span>, plan único todo incluido.
+              Opera tus campañas con ayuda de la IA por{" "}
+              <span className="font-semibold text-white">$699 MXN al mes</span>, o deja que nuestro equipo las administre.
+              Los contactos llegan a tu WhatsApp y el presupuesto de anuncios se lo pagas directo a Google.
             </p>
 
             <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -144,10 +164,10 @@ export default function AgenciaGoogleAdsPage() {
                 Probar 14 días gratis
               </a>
               <a
-                href="#tipos"
+                href="#opciones"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-8 py-4 text-lg font-bold backdrop-blur-sm transition-all hover:bg-white/10"
               >
-                Ver tipos de campaña
+                Comparar opciones
               </a>
             </div>
             <p className="mt-3 text-sm text-white/40">14 días gratis · Sin tarjeta · Cancela cuando quieras</p>
@@ -165,10 +185,49 @@ export default function AgenciaGoogleAdsPage() {
               optimización de páginas de destino y reportes de ROAS (retorno de inversión publicitaria).
             </p>
             <p className="mt-4 text-lg leading-relaxed text-white/80">
-              <strong>INDEXA</strong> automatiza el 80% del trabajo de una agencia de Google Ads usando IA. La cuenta
-              se configura en menos de 24 horas, las pujas se optimizan solas y los leads llegan directo a tu WhatsApp
-              con nombre, servicio que buscan y zona — todo por <strong>$699 MXN al mes</strong> en un plan único todo incluido, sin contrato anual.
+              Con <strong>INDEXA</strong> hay dos formas de trabajar: usar la plataforma y operar tú la cuenta con el
+              asistente de IA, o contratar la{" "}
+              <Link href="/administracion-de-campanas" className="font-semibold text-blue-300 underline underline-offset-4">
+                administración de campañas
+              </Link>{" "}
+              y que lo haga nuestro equipo.
             </p>
+          </div>
+        </section>
+
+        <ResultadosReales titulo="Una cuenta real de Google Ads que administramos" />
+
+        <section id="opciones" className="relative bg-[#070b1f] py-20">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6">
+            <h2 className="text-3xl font-extrabold sm:text-4xl">¿Cuánto cuesta y quién opera la cuenta?</h2>
+            <div className="mt-8 overflow-x-auto rounded-2xl border border-white/10">
+              <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+                <thead className="bg-white/5">
+                  <tr>
+                    <th scope="col" className="px-4 py-3 font-bold"><span className="sr-only">Tema</span></th>
+                    <th scope="col" className="px-4 py-3 font-bold">Plataforma INDEXA</th>
+                    <th scope="col" className="px-4 py-3 font-bold">Administración por INDEXA</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {opciones.map((o) => (
+                    <tr key={o.tema} className="border-t border-white/10">
+                      <th scope="row" className="px-4 py-3 font-semibold text-white">{o.tema}</th>
+                      <td className="px-4 py-3 text-white/75">{o.plataforma}</td>
+                      <td className="px-4 py-3 text-white/75">{o.administracion}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 className="mt-10 text-lg font-bold">Antes de decidir, lee</h3>
+            <ul className="mt-3 space-y-2">
+              {guiasRelacionadas.map((g) => (
+                <li key={g.href}>
+                  <Link href={g.href} className="text-blue-300 underline underline-offset-4 hover:text-white">{g.texto}</Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -177,7 +236,7 @@ export default function AgenciaGoogleAdsPage() {
             <div className="text-center">
               <p className="text-sm font-bold uppercase tracking-wider text-blue-400">Tipos de campaña</p>
               <h2 className="mt-3 text-3xl font-extrabold sm:text-5xl">
-                6 formatos de Google Ads. Te configuramos los que necesites.
+                6 formatos de Google Ads
               </h2>
             </div>
 
@@ -222,9 +281,9 @@ export default function AgenciaGoogleAdsPage() {
             </div>
 
             <div className="mt-14 rounded-3xl border border-blue-500/30 bg-gradient-to-br from-blue-500/10 via-cyan-500/5 to-emerald-400/10 p-8 text-center backdrop-blur-sm sm:p-12">
-              <h3 className="text-2xl font-extrabold sm:text-3xl">¿Listo para aparecer arriba en Google?</h3>
+              <h3 className="text-2xl font-extrabold sm:text-3xl">¿Empezamos con tu cuenta de Google Ads?</h3>
               <p className="mx-auto mt-3 max-w-xl text-white/70">
-                Activamos tu primera campaña en menos de 24 horas. Sin contratos, pagás mes a mes.
+                Prueba la plataforma 14 días sin tarjeta. Sin contratos: pagas mes a mes.
               </p>
               <a
                 href="/registro"

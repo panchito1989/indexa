@@ -46,6 +46,12 @@ Schema.org es un vocabulario de datos estructurados que ayuda a Google y a los m
 ### ¿Cuánto se invierte en anuncios para PYMES en México?
 Con INDEXA puedes empezar con $50 MXN/día (~$1,500 MXN/mes) en Meta Ads o TikTok Ads. Negocios locales típicamente ven primeros resultados (mensajes de WhatsApp entrantes) en 3-7 días con esa inversión, segmentando por zona (radio de 2-5 km del negocio) y horario de apertura.
 
+### ¿Cuánto cuesta WhatsApp Business API en México?
+Meta cobra por mensaje entregado, no por conversación (cambió el 1 de julio de 2025). Desde el 1 de octubre de 2026, en México: marketing $0.0397 USD ($0.7298 MXN); utilidad, autenticación y servicio $0.0085 USD ($0.1565 MXN). Los primeros 1,000 mensajes de servicio al mes son gratis por número. Detalle y ejemplos: https://indexaia.com/guia/whatsapp-business-api-precio-mexico
+
+### ¿Cuánto cobra INDEXA por Google Ads?
+La plataforma cuesta $699 MXN/mes y la opera el propio negocio con un asistente de IA. Que INDEXA administre la cuenta es un servicio aparte que se cotiza según la inversión. El presupuesto de anuncios se paga directo a Google. Detalle y caso real: https://indexaia.com/agencia-google-ads
+
 ### ¿Cómo me ayuda la IA a crear mi sitio?
 La IA analiza nombre del negocio, descripción y categoría, y genera automáticamente:
 - Textos optimizados para SEO local

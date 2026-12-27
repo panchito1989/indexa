@@ -148,7 +148,7 @@ export default function SitioWebTallerMecanico() {
             </h2>
             <div className="grid gap-6 sm:grid-cols-3">
               {[
-                { titulo: "El 87% busca en Google antes de llevar su auto", desc: "Si no apareces en Google, los llevas a la competencia. Tu página web con SEO local cambia eso.", icono: "🔍" },
+                { titulo: "Muchos buscan en Google antes de llevar su auto", desc: "Si no apareces en Google, los llevas a la competencia. Tu página web con SEO local cambia eso.", icono: "🔍" },
                 { titulo: "Cotizaciones por WhatsApp sin llamadas", desc: "Botón directo con mensaje preconfigurado: 'Quiero una cotización para mi auto'. Sin teléfono, sin esperas.", icono: "💬" },
                 { titulo: "Genera confianza antes de que lleguen", desc: "Galería de trabajos terminados y reseñas de clientes para que confíen en ti antes de poner un pie en tu taller.", icono: "⭐" },
               ].map((b) => (

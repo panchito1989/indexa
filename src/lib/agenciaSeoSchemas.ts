@@ -5,7 +5,8 @@
  *
  * Estos schemas están diseñados para maximizar:
  *   - Google AI Overviews (FAQPage + Service + Organization).
- *   - SERP rich results (Service + Offer + AggregateRating).
+ *   - SERP rich results (Service + Offer). Sin AggregateRating: no hay reseñas
+ *     verificables que lo respalden (mismo criterio que `src/app/layout.tsx`).
  *   - Citas por LLMs (passages claros + provider Organization fuerte).
  */
 
@@ -36,13 +37,6 @@ export const indexaOrganization = {
     "https://www.linkedin.com/company/indexa-ia",
     "https://www.tiktok.com/@indexa.ia",
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "47",
-    bestRating: "5",
-    worstRating: "1",
-  },
 } as const;
 
 export interface AgenciaServiceSchemaOpts {

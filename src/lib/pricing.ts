@@ -21,5 +21,5 @@ export const planOfferMx = {
   price: PLAN_MXN.price,
   priceCurrency: PLAN_MXN.currency,
   availability: "https://schema.org/InStock",
-  priceValidUntil: "2026-12-31",
+  priceValidUntil: "2027-12-31",
 } as const;

@@ -22,7 +22,7 @@ const jsonLd = {
   author: { "@type": "Organization", name: "INDEXA" },
   publisher: { "@type": "Organization", name: "INDEXA" },
   datePublished: "2026-01-20",
-  dateModified: "2026-03-25",
+  dateModified: "2026-12-27",
   mainEntityOfPage: `${SITE_URL}/guia/seo-local-mexico`,
 };
 
@@ -119,11 +119,11 @@ export default function GuiaSEOLocal() {
             son ejemplos de búsquedas locales.
           </p>
           <p>
-            Según Google, <strong>el 46% de todas las búsquedas tienen intención
-            local</strong>, y el 76% de las personas que buscan algo cercano en
-            su teléfono visitan un negocio en las siguientes 24 horas. Para PYMES
-            en México, dominar el SEO local es la estrategia de marketing con
-            mejor retorno de inversión.
+            Importa porque quien busca así <strong>ya necesita el servicio y está
+            cerca</strong>. Google ordena esos resultados según tres cosas:
+            relevancia, distancia y prominencia, es decir, qué tan conocido es el
+            negocio. La distancia no la controlas; las otras dos sí, y de eso
+            trata esta guía.
           </p>
 
           <h2>Los 4 factores clave del SEO local</h2>
