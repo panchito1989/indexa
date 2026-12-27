@@ -168,9 +168,9 @@ export const servicios: Servicio[] = [
     },
     benefits: [
       {
-        titulo: "Conversión 3-5x mayor que una web tradicional",
+        titulo: "Pensada para que te escriban",
         descripcion:
-          "El diseño está optimizado siguiendo los patrones que usan los unicornios tech para convertir.",
+          "El botón de WhatsApp, tus servicios y tu ubicación están a la vista desde el primer momento.",
         icon: "rocket",
       },
       {
@@ -226,19 +226,13 @@ export const servicios: Servicio[] = [
         label: "Tiempo para tener web",
         before: "2 a 8 semanas",
         after: "Menos de 3 minutos",
-        delta: "1000x más rápido",
+        delta: "De semanas a minutos",
       },
       {
         label: "Costo de arranque",
         before: "$8,000 a $50,000 MXN",
         after: "$699/mes todo incluido",
-        delta: "Hasta 95% menos",
-      },
-      {
-        label: "Tasa de conversión típica",
-        before: "0.5% – 1%",
-        after: "3% – 7%",
-        delta: "5x más leads",
+        delta: "Sin pago inicial",
       },
     ],
     stats: [
@@ -315,7 +309,7 @@ export const servicios: Servicio[] = [
     heroSubtitle:
       "Conectamos tu cuenta de Meta y Google, y nuestra IA decide en tiempo real qué anuncio funciona, a quién mostrarlo y cuánto pagar por cada click. Tú solo recibes los clientes.",
     heroPitch:
-      "El 80% de los anuncios de PYMES en México pierden dinero porque nadie los optimiza. Aquí los optimizamos cada 6 minutos sin que muevas un dedo.",
+      "Muchos anuncios de PYMES pierden dinero porque nadie los revisa después de publicarlos. Aquí los optimizamos cada 6 minutos sin que muevas un dedo.",
     heroVisual: "adsRadar",
     primaryColor: "#ff6600",
     secondaryColor: "#ffaa00",
@@ -360,7 +354,7 @@ export const servicios: Servicio[] = [
     },
     benefits: [
       {
-        titulo: "Reduces el costo por cliente hasta 60%",
+        titulo: "Reduces el gasto que no trae contactos",
         descripcion:
           "La IA elimina el desperdicio. Solo gasta donde hay personas listas para comprar.",
         icon: "money",
@@ -415,10 +409,10 @@ export const servicios: Servicio[] = [
     },
     metrics: [
       {
-        label: "Costo por lead promedio",
-        before: "$180 – $400 MXN",
-        after: "$45 – $90 MXN",
-        delta: "Hasta 75% menos",
+        label: "Costo por contacto (caso real, Google Ads en CDMX)",
+        before: "$343 MXN, primeros 9 días",
+        after: "$159 MXN, agosto de 2026",
+        delta: "Una cuenta real, no un promedio",
       },
       {
         label: "Tiempo para optimizar",
@@ -426,16 +420,10 @@ export const servicios: Servicio[] = [
         after: "Cada 6 minutos",
         delta: "Tiempo real",
       },
-      {
-        label: "Mensajes por mes (PYME típica)",
-        before: "20 – 40",
-        after: "150 – 400",
-        delta: "8x más",
-      },
     ],
     stats: [
-      { valor: "−60%", label: "Costo por cliente" },
-      { valor: "8x", label: "Más mensajes" },
+      { valor: "3", label: "Plataformas: Google, Meta y TikTok" },
+      { valor: "0%", label: "Comisión sobre tu inversión" },
       { valor: "24/7", label: "Optimización IA" },
     ],
     whoIsItFor: {
@@ -507,7 +495,7 @@ export const servicios: Servicio[] = [
     heroSubtitle:
       "Optimizamos tu sitio para que cuando alguien busque tu giro en tu ciudad, aparezcas tú primero. Tráfico orgánico significa clientes que no pagaste por traer.",
     heroPitch:
-      "El 75% de la gente nunca llega a la segunda página de Google. Si no estás arriba, eres invisible — sin importar qué tan bueno seas.",
+      "Poca gente pasa de la primera página de Google. Si no estás ahí, es difícil que te encuentren, por bueno que seas.",
     heroVisual: "seoDataFlow",
     primaryColor: "#10b981",
     secondaryColor: "#06b6d4",
@@ -560,7 +548,7 @@ export const servicios: Servicio[] = [
       {
         titulo: "Aparece en el mapa de Google",
         descripcion:
-          "Esos primeros 3 resultados con foto y reseñas reciben el 60% de los clicks locales.",
+          "Son los 3 negocios que Google muestra con mapa y reseñas, antes que los demás resultados.",
         icon: "target",
       },
       {
@@ -607,26 +595,26 @@ export const servicios: Servicio[] = [
     },
     metrics: [
       {
-        label: "Posición típica en Google",
-        before: "Página 4-7",
-        after: "Top 3 en local pack",
-        delta: "Salto a primera página",
+        label: "Datos del negocio para Google",
+        before: "Sueltos en el texto",
+        after: "Schema.org LocalBusiness",
+        delta: "Incluido",
       },
       {
-        label: "Tráfico orgánico mensual",
-        before: "10 – 50 visitas",
-        after: "400 – 2,000 visitas",
-        delta: "Rango típico, no garantizado",
+        label: "Títulos y descripciones",
+        before: "Genéricos o repetidos",
+        after: "Con tu giro y tu ciudad",
+        delta: "Incluido",
       },
       {
-        label: "Llamadas y mensajes desde Google",
-        before: "0 – 2 al mes",
-        after: "30 – 120 al mes",
-        delta: "Crecimiento orgánico",
+        label: "Seguimiento de posiciones",
+        before: "A ojo",
+        after: "Medido cada semana",
+        delta: "Con datos",
       },
     ],
     stats: [
-      { valor: "Top 3", label: "En Google local" },
+      { valor: "Semanal", label: "Revisión de posiciones" },
       { valor: "Schema.org", label: "SEO local incluido" },
       { valor: "1.5 s", label: "Carga del sitio" },
     ],
@@ -924,7 +912,7 @@ export const servicios: Servicio[] = [
         {
           titulo: "Aprende cada día",
           descripcion:
-            "Cada conversación lo entrena más. A los 30 días sabe contestar el 90% de las dudas sin tu ayuda.",
+            "Agregas las preguntas que no supo contestar y la próxima vez las responde solo.",
         },
       ],
     },
@@ -936,9 +924,9 @@ export const servicios: Servicio[] = [
         icon: "clock",
       },
       {
-        titulo: "Conviertes 3x más por respuesta rápida",
+        titulo: "Contestas antes que tu competencia",
         descripcion:
-          "Estudios muestran que responder en menos de 5 minutos triplica la tasa de cierre.",
+          "Quien pregunta por WhatsApp suele escribir a varios negocios. Responder al momento te mantiene en la conversación.",
         icon: "rocket",
       },
       {
@@ -997,16 +985,16 @@ export const servicios: Servicio[] = [
         delta: "Cobertura total",
       },
       {
-        label: "Tasa de conversión de leads",
-        before: "8% – 15%",
-        after: "25% – 40%",
-        delta: "Hasta 3x",
+        label: "Citas",
+        before: "Se acuerdan mensaje por mensaje",
+        after: "Se agendan en tu calendario",
+        delta: "Sin que intervengas",
       },
     ],
     stats: [
       { valor: "<3 s", label: "Respuesta promedio" },
       { valor: "24/7", label: "Sin descanso" },
-      { valor: "+90%", label: "Resolución sin humano" },
+      { valor: "4", label: "Canales en un solo panel" },
     ],
     whoIsItFor: {
       titulo: "Es para ti si...",
@@ -1077,7 +1065,7 @@ export const servicios: Servicio[] = [
     heroSubtitle:
       "Conectamos las herramientas que ya usas (WhatsApp, Google Calendar, hojas de cálculo, CRM, pagos, facturación) para que el flujo de trabajo de tu negocio funcione solo. Cero copy-paste. Cero olvidos.",
     heroPitch:
-      "El secreto de las empresas que crecen 10x sin contratar más gente: automatizan todo lo aburrido. Hoy automatizar es para todos, no solo para corporativos.",
+      "Las empresas grandes automatizan lo repetitivo para dedicar a su gente a vender y atender. Hoy automatizar es para todos, no solo para corporativos.",
     heroVisual: "automationMesh",
     primaryColor: "#d946ef",
     secondaryColor: "#6366f1",
@@ -1096,7 +1084,7 @@ export const servicios: Servicio[] = [
         {
           titulo: "Citas → calendario → recordatorio",
           descripcion:
-            "El cliente agenda, queda en tu Google Calendar y recibe recordatorios por WhatsApp 24h y 1h antes. Reduce no-shows en 70%.",
+            "El cliente agenda, queda en tu Google Calendar y recibe recordatorios por WhatsApp 24h y 1h antes, para que menos gente falte.",
         },
         {
           titulo: "Pago confirmado → factura → entrega",
@@ -1188,15 +1176,15 @@ export const servicios: Servicio[] = [
     metrics: [
       {
         label: "Tiempo dedicado a tareas operativas",
-        before: "20-30 hrs/semana",
-        after: "2-5 hrs/semana",
-        delta: "Hasta 90% menos",
+        before: "Copiar y pegar a mano",
+        after: "Flujos que corren solos",
+        delta: "Menos trabajo manual",
       },
       {
-        label: "Tasa de cancelación de citas (no-show)",
-        before: "30% – 40%",
-        after: "8% – 12%",
-        delta: "70% menos",
+        label: "Recordatorios de cita",
+        before: "Cuando alguien se acuerda",
+        after: "24 h y 1 h antes, siempre",
+        delta: "Automático",
       },
       {
         label: "Tiempo entre compra y factura",
@@ -1206,9 +1194,9 @@ export const servicios: Servicio[] = [
       },
     ],
     stats: [
-      { valor: "+15h", label: "Recuperadas/semana" },
-      { valor: "−70%", label: "Citas perdidas" },
-      { valor: "500+", label: "Apps integrables" },
+      { valor: "7 días", label: "Para ponerlo en marcha" },
+      { valor: "2", label: "Recordatorios por cita" },
+      { valor: "24/7", label: "Funcionando solo" },
     ],
     whoIsItFor: {
       titulo: "Es para ti si...",

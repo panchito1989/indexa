@@ -2,15 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { costoMensualMXN, FUENTE_META, TARIFAS_WHATSAPP_MX } from "@/lib/tarifasWhatsapp";
 
 const rawUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://indexaia.com";
 const SITE_URL = rawUrl.startsWith("http") ? rawUrl : `https://${rawUrl}`;
 const PAGE_PATH = "/guia/whatsapp-business-api-precio-mexico";
 
 export const metadata: Metadata = {
-  title: "WhatsApp Business API: Precio en México 2026",
+  title: { absolute: "Precio de WhatsApp Business API en México por mensaje" },
   description:
-    "Guía completa de precios de WhatsApp Business API en México 2026: costo por conversación, comparativa proveedores (Twilio, 360dialog, Meta Cloud), requisitos y pasos para activarla en tu PYME.",
+    "Meta cobra por mensaje: en México, $0.73 MXN marketing y $0.16 MXN utilidad. 1,000 mensajes de servicio gratis al mes. Tarifas desde octubre de 2026.",
   alternates: { canonical: PAGE_PATH },
   openGraph: {
     title: "WhatsApp Business API Precio México 2026 — INDEXA",
@@ -33,7 +34,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "WhatsApp Business API Precio México 2026: Cuánto Cuesta y Cómo Activarla",
   description:
-    "Guía detallada del costo de WhatsApp Business API en México en 2026. Tarifas oficiales de Meta, comparativa de proveedores y pasos para activarla.",
+    "Cuánto cobra Meta por mensaje de WhatsApp Business API en México desde octubre de 2026, qué es gratis, ejemplos de gasto mensual y pasos para activarla.",
   author: { "@type": "Organization", name: "INDEXA", url: SITE_URL },
   publisher: {
     "@type": "Organization",
@@ -42,7 +43,7 @@ const articleJsonLd = {
     logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
   },
   datePublished: "2026-04-15",
-  dateModified: "2026-05-01",
+  dateModified: TARIFAS_WHATSAPP_MX.verificado,
   mainEntityOfPage: `${SITE_URL}${PAGE_PATH}`,
   inLanguage: "es-MX",
   about: {
@@ -67,11 +68,29 @@ const faqJsonLd = {
   mainEntity: [
     {
       "@type": "Question",
+      name: "¿WhatsApp Business API se cobra por mensaje o por conversación?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text:
+          "Por mensaje. Meta eliminó el cobro por conversación de 24 horas el 1 de julio de 2025. Hoy cobra cada mensaje entregado (no los enviados que no llegan), según su categoría y el país del número que lo recibe.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "¿Qué cambió en los precios de WhatsApp el 1 de octubre de 2026?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text:
+          "Tres cosas en México: el mensaje de marketing subió de $0.0305 a $0.0397 USD; los mensajes de servicio dejaron de ser ilimitados y gratis, y ahora sólo lo son los primeros 1,000 al mes por número; y los mensajes de utilidad enviados dentro de la ventana de 24 horas, que eran gratis, ahora se cobran.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "¿Cuánto cuesta WhatsApp Business API en México en 2026?",
       acceptedAnswer: {
         "@type": "Answer",
         text:
-          "El costo en México (zona MX) varía según el tipo de conversación: Marketing $0.0822 USD por conversación de 24h, Utilidad (notificaciones de orden) $0.0080 USD, Autenticación $0.0344 USD y Servicio (responder al cliente) $0.0044 USD. Las primeras 1,000 conversaciones de servicio al mes son gratis cuando inicias desde el botón de chat en tu sitio. Estas son tarifas oficiales de Meta a abril 2026.",
+          "Meta cobra por mensaje entregado. Desde el 1 de octubre de 2026, en México cada mensaje de marketing cuesta $0.0397 USD ($0.7298 MXN) y cada mensaje de utilidad, autenticación o servicio cuesta $0.0085 USD ($0.1565 MXN). Los primeros 1,000 mensajes de servicio de cada mes son gratis por número de teléfono.",
       },
     },
     {
@@ -80,7 +99,7 @@ const faqJsonLd = {
       acceptedAnswer: {
         "@type": "Answer",
         text:
-          "No. WhatsApp Business es la app gratuita para celular con catálogo, etiquetas y respuestas rápidas, limitada a 1 dispositivo. WhatsApp Business API es la solución corporativa que permite múltiples agentes simultáneos, integración con CRM, chatbots, automatizaciones y envío masivo de plantillas aprobadas. La API es la única forma de conectar el chat a un sistema de ventas o IA conversacional.",
+          "No. WhatsApp Business es la app gratuita para celular, con catálogo, etiquetas y respuestas rápidas, pensada para que contesten una o pocas personas. WhatsApp Business API no tiene app propia: se usa a través de un panel o sistema y permite varios agentes, integración con CRM, chatbots y envío de plantillas aprobadas. Meta cobra los mensajes de la API; los de la app no.",
       },
     },
     {
@@ -98,25 +117,16 @@ const faqJsonLd = {
       acceptedAnswer: {
         "@type": "Answer",
         text:
-          "Sí, pero perderás el acceso a la app móvil para ese número. Por eso muchos negocios usan un número distinto para la API y mantienen el original como personal. La migración tarda 24-48 horas hábiles.",
+          "Sí. Si haces una migración completa, ese número deja de funcionar en la app. Meta también permite, con algunos proveedores, usar el mismo número en la app y en la API a la vez (lo llama coexistencia). Pregunta a tu proveedor cuál de las dos ofrece antes de mover tu número principal.",
       },
     },
     {
       "@type": "Question",
-      name: "¿Hay un mínimo de conversaciones para usar la API?",
+      name: "¿Hay un mínimo de mensajes para usar la API?",
       acceptedAnswer: {
         "@type": "Answer",
         text:
-          "No hay mínimo de Meta. Algunos proveedores cobran una mensualidad fija aparte de las conversaciones (Twilio cobra ~$5 USD/mes por número, INDEXA lo incluye en el plan). Si recibes menos de 50 mensajes al mes, probablemente WhatsApp Business gratis sea suficiente. La API tiene sentido cuando quieres automatización, varios agentes o integración con sistemas.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "¿Cuántos clientes nuevos puede atraer un chatbot en WhatsApp?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text:
-          "Depende del tráfico del sitio y el tipo de negocio. PYMES mexicanas con 1,000 visitas mensuales y un chatbot bien configurado típicamente convierten 8-15% en conversaciones, y de ahí cierran 25-40% en clientes. Esto se traduce en 20-60 clientes nuevos al mes adicionales sin contratar más personal.",
+          "Meta no exige un mínimo de mensajes. Algunos proveedores cobran además una mensualidad o un cargo por mensaje. Si recibes pocos mensajes al día y contesta una sola persona, la app gratuita de WhatsApp Business suele ser suficiente. La API tiene sentido cuando necesitas automatización, varios agentes o conectar el chat con otros sistemas.",
       },
     },
   ],
@@ -124,94 +134,77 @@ const faqJsonLd = {
 
 interface ProviderRow {
   proveedor: string;
-  setup: string;
-  mensualidad: string;
-  conversacion: string;
-  panelEspañol: string;
-  pros: string;
-  contras: string;
+  costoFijo: string;
+  porMensaje: string;
+  conviene: string;
+  considera: string;
 }
 
 const PROVIDERS: ProviderRow[] = [
   {
+    proveedor: "Meta Cloud API directo",
+    costoFijo: "Sin mensualidad de Meta",
+    porMensaje: "Tarifa de Meta",
+    conviene: "Tienes quien programe la integración",
+    considera: "No incluye panel de atención ni chatbot listos para usar",
+  },
+  {
     proveedor: "INDEXA",
-    setup: "Gratis",
-    mensualidad: "Incluido en el plan único ($699 MXN)",
-    conversacion: "Tarifa Meta directa, sin markup",
-    panelEspañol: "Sí, panel completo en español",
-    pros: "Chatbot IA incluido, integración con sitio web, soporte WhatsApp",
-    contras: "Requiere plan INDEXA",
+    costoFijo: "$699 MXN/mes (plan único)",
+    porMensaje: "Tarifa de Meta, sin recargo",
+    conviene: "Quieres chatbot, sitio web y panel en español en un solo plan",
+    considera: "Requiere el plan; no se vende la API suelta",
   },
   {
-    proveedor: "Meta Cloud API (oficial)",
-    setup: "Gratis",
-    mensualidad: "$0",
-    conversacion: "Tarifa oficial Meta",
-    panelEspañol: "Limitado, panel técnico",
-    pros: "100% oficial, gratis sin proveedor",
-    contras: "Requiere developer, sin chatbot, sin UI",
-  },
-  {
-    proveedor: "Twilio",
-    setup: "$0",
-    mensualidad: "$5 USD/número/mes",
-    conversacion: "Tarifa Meta + ~$0.005 USD markup",
-    panelEspañol: "Inglés",
-    pros: "Estable, internacional, muchas integraciones",
-    contras: "Caro a escala, soporte solo en inglés",
-  },
-  {
-    proveedor: "360dialog",
-    setup: "$0",
-    mensualidad: "€19/mes (~$420 MXN)",
-    conversacion: "Tarifa Meta directa",
-    panelEspañol: "Inglés/alemán",
-    pros: "BSP oficial, buena documentación",
-    contras: "Soporte en horario europeo",
-  },
-  {
-    proveedor: "Gupshup",
-    setup: "$0",
-    mensualidad: "$10-50 USD según volumen",
-    conversacion: "Tarifa Meta + markup variable",
-    panelEspañol: "Inglés",
-    pros: "Muchas plantillas, facturación India",
-    contras: "Curva de aprendizaje, sin equipo en LATAM",
+    proveedor: "Otros proveedores (Twilio, 360dialog, Gupshup…)",
+    costoFijo: "Varía: mensualidad, cargo por número o ninguno",
+    porMensaje: "Tarifa de Meta, a veces más un recargo propio",
+    conviene: "Ya usas su plataforma o necesitas integraciones a medida",
+    considera: "Pide por escrito mensualidad, recargo por mensaje y moneda de cobro",
   },
 ];
 
-interface ConversationRate {
+interface MessageRate {
   tipo: string;
   descripcion: string;
   precio: string;
   ejemplo: string;
 }
 
-const CONVERSATION_RATES: ConversationRate[] = [
+const precio = ({ usd, mxn }: { usd: number; mxn: number }) => `$${usd} USD ($${mxn} MXN)`;
+
+const MESSAGE_RATES: MessageRate[] = [
   {
-    tipo: "Servicio",
-    descripcion: "El cliente te escribe primero. Tienes 24h para responder lo que necesite.",
-    precio: "$0.0044 USD (~$0.08 MXN)",
-    ejemplo: "Las primeras 1,000 al mes son gratis si inician desde tu sitio web.",
+    tipo: "Marketing",
+    descripcion: "Ofertas, promociones y lanzamientos. Requiere plantilla aprobada.",
+    precio: precio(TARIFAS_WHATSAPP_MX.marketing),
+    ejemplo: "Anuncio de una promoción a tu base de clientes.",
   },
   {
     tipo: "Utilidad",
-    descripcion: "Notificaciones transaccionales (recordatorios de cita, status de orden, factura).",
-    precio: "$0.0080 USD (~$0.14 MXN)",
-    ejemplo: "Recordatorio de cita 24h antes, ticket de pedido confirmado.",
+    descripcion: "Avisos sobre algo que el cliente ya pidió. Requiere plantilla aprobada.",
+    precio: precio(TARIFAS_WHATSAPP_MX.utilidad),
+    ejemplo: "Recordatorio de cita, pedido confirmado, orden lista.",
   },
   {
     tipo: "Autenticación",
-    descripcion: "Códigos OTP / verificación de cuenta.",
-    precio: "$0.0344 USD (~$0.60 MXN)",
-    ejemplo: "Código de 6 dígitos para login en tu app.",
+    descripcion: "Códigos de verificación de un solo uso.",
+    precio: precio(TARIFAS_WHATSAPP_MX.autenticacion),
+    ejemplo: "Código de 6 dígitos para entrar a tu app.",
   },
   {
-    tipo: "Marketing",
-    descripcion: "Ofertas, promociones, lanzamientos. Requiere plantilla aprobada.",
-    precio: "$0.0822 USD (~$1.43 MXN)",
-    ejemplo: "Anuncio de oferta del 10 de mayo a tu base de clientes.",
+    tipo: "Servicio",
+    descripcion: "Respuestas libres dentro de las 24 h posteriores al último mensaje del cliente.",
+    precio: `Gratis los primeros 1,000 al mes; después ${precio(TARIFAS_WHATSAPP_MX.servicio)}`,
+    ejemplo: "Contestar una duda sobre precios u horarios.",
   },
+];
+
+const ESCENARIOS = [
+  { negocio: "Taller mecánico", servicio: 200, utilidad: 50, marketing: 0 },
+  { negocio: "Consultorio dental", servicio: 300, utilidad: 400, marketing: 0 },
+  { negocio: "Restaurante", servicio: 500, utilidad: 230, marketing: 200 },
+  { negocio: "Tienda con mucho chat", servicio: 5000, utilidad: 500, marketing: 1000 },
 ];
 
 export default function GuiaWhatsAppBusinessAPIPrecio() {
@@ -236,7 +229,7 @@ export default function GuiaWhatsAppBusinessAPIPrecio() {
               <span className="text-white/60">WhatsApp Business API · Precio México</span>
             </nav>
             <span className="inline-block rounded-full bg-emerald-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-emerald-300">
-              Guía oficial · Tarifas 2026
+              Tarifas vigentes desde octubre de 2026
             </span>
             <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
               WhatsApp Business API{" "}
@@ -245,32 +238,32 @@ export default function GuiaWhatsAppBusinessAPIPrecio() {
               </span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/65">
-              Cuánto cuesta de verdad activar WhatsApp Business API para tu PYME mexicana, qué incluye Meta sin cobrar y cómo evitar pagar de más a un proveedor.
+              Cuánto cobra Meta por cada mensaje, qué sigue siendo gratis y cuánto gastaría al mes un negocio como el tuyo.
             </p>
             <p className="mt-4 text-xs text-white/40">
-              Última actualización: 1 de mayo 2026 · Tarifas verificadas con Meta directamente.
+              Última revisión: 27 de diciembre de 2026
             </p>
           </div>
         </section>
 
         <article className="prose prose-lg prose-gray mx-auto max-w-3xl px-4 py-16 sm:px-6">
-          <h2>Respuesta directa</h2>
+          <h2>¿Cuánto cuesta WhatsApp Business API en México?</h2>
           <p>
-            <strong>Activar WhatsApp Business API en México cuesta entre $0 y $1,500 MXN al mes</strong> dependiendo de cómo lo conectes:
-          </p>
-          <ul>
-            <li><strong>Más barato (técnico):</strong> Meta Cloud API directo + un developer = $0 fijo + tarifas por conversación (~$200-800 MXN/mes para una PYME típica).</li>
-            <li><strong>Más fácil (recomendado para PYMES):</strong> Una plataforma como <Link href="/servicios/chatbot-inteligente" className="font-semibold text-indexa-orange">INDEXA</Link> que incluye chatbot IA, panel en español y tarifas Meta sin markup = $699 MXN/mes (plan único) todo incluido.</li>
-            <li><strong>Internacional:</strong> Twilio o 360dialog = $5-19 USD/mes + tarifas + markup. Caro a escala y sin soporte local.</li>
-          </ul>
-          <p>
-            La pregunta correcta no es <em>cuánto cuesta la API</em>, sino <strong>cuánto te ahorras dejando que un chatbot conteste a tus clientes 24/7 en lugar de perder ventas por no contestar a tiempo</strong>.
+            <strong>
+              Meta cobra por mensaje entregado: $0.73 MXN por mensaje de marketing y $0.16 MXN por mensaje de utilidad,
+              autenticación o servicio.
+            </strong>{" "}
+            Los primeros 1,000 mensajes de servicio de cada mes son gratis por número de teléfono. A eso se suma lo que
+            cobre tu proveedor, si usas uno. Son las tarifas para México desde el 1 de octubre de 2026.
           </p>
 
-          <h2>Las 4 tarifas oficiales de Meta (2026)</h2>
+          <h2>¿Se cobra por mensaje o por conversación?</h2>
           <p>
-            Meta cobra por &quot;conversación&quot; — que dura 24 horas desde el primer mensaje. Hay 4 categorías y México (zona MX) tiene tarifas más bajas que LATAM general:
+            Por mensaje. Meta dejó de cobrar por conversación de 24 horas el 1 de julio de 2025. Si una página o un
+            proveedor todavía te cotiza &quot;por conversación&quot;, está usando el modelo anterior.
           </p>
+
+          <h2>Tarifas por mensaje en México</h2>
         </article>
 
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
@@ -280,12 +273,12 @@ export default function GuiaWhatsAppBusinessAPIPrecio() {
                 <tr className="border-b-2 border-gray-200 bg-gray-50">
                   <th className="px-4 py-3 text-left font-bold text-indexa-gray-dark">Tipo</th>
                   <th className="px-4 py-3 text-left font-bold text-indexa-gray-dark">Cuándo se usa</th>
-                  <th className="px-4 py-3 text-left font-bold text-emerald-600">Precio (MX)</th>
+                  <th className="px-4 py-3 text-left font-bold text-emerald-600">Precio por mensaje</th>
                   <th className="px-4 py-3 text-left font-bold text-indexa-gray-dark">Ejemplo</th>
                 </tr>
               </thead>
               <tbody>
-                {CONVERSATION_RATES.map((row) => (
+                {MESSAGE_RATES.map((row) => (
                   <tr key={row.tipo} className="border-b border-gray-100">
                     <td className="px-4 py-3 font-bold text-indexa-gray-dark">{row.tipo}</td>
                     <td className="px-4 py-3 text-gray-700">{row.descripcion}</td>
@@ -297,47 +290,64 @@ export default function GuiaWhatsAppBusinessAPIPrecio() {
             </table>
           </div>
           <p className="mt-3 text-xs text-gray-500">
-            Tarifas oficiales de Meta para zona MX, abril 2026. Pueden cambiar; revisa{" "}
-            <a href="https://developers.facebook.com/docs/whatsapp/pricing" target="_blank" rel="noopener noreferrer" className="text-indexa-orange hover:underline">
-              developers.facebook.com/docs/whatsapp/pricing
+            Tarifas para números de México vigentes desde el 1 de octubre de 2026. Los importes en pesos aplican a cuentas
+            facturadas en MXN. Meta puede cambiarlas cada trimestre; consulta la{" "}
+            <a href={FUENTE_META} target="_blank" rel="noopener noreferrer" className="text-indexa-orange hover:underline">
+              tarifa oficial de Meta
             </a>{" "}
             antes de presupuestar.
           </p>
         </div>
 
         <article className="prose prose-lg prose-gray mx-auto max-w-3xl px-4 py-16 sm:px-6">
-          <h2>Cuánto gasta de verdad una PYME mexicana al mes</h2>
+          <h2>¿Qué cambió el 1 de octubre de 2026?</h2>
+          <ul>
+            <li><strong>Marketing subió</strong> de $0.0305 a $0.0397 USD por mensaje en México.</li>
+            <li><strong>Los mensajes de servicio ya no son gratis sin límite.</strong> Hay 1,000 gratis al mes por número y no se acumulan.</li>
+            <li><strong>Los mensajes de utilidad dentro de la ventana de 24 horas ahora se cobran.</strong> Antes eran gratis.</li>
+          </ul>
+
+          <h2>¿Qué mensajes siguen siendo gratis?</h2>
+          <ul>
+            <li>Los primeros 1,000 mensajes de servicio del mes en cada número.</li>
+            <li>
+              Los que envías a quien te escribió desde un anuncio de clic a WhatsApp, mientras siga abierta esa ventana
+              gratuita: hasta 7 días según la documentación de Meta.
+            </li>
+          </ul>
+
+          <h2>¿Cuánto gastaría al mes un negocio como el tuyo?</h2>
           <p>
-            Calculamos 3 escenarios reales basados en clientes de INDEXA en México:
+            Son ejemplos calculados con las tarifas de arriba, no cuentas de clientes. Sólo incluyen lo que cobra Meta;
+            súmale la mensualidad de tu proveedor.
           </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Negocio</th>
+                <th>Servicio</th>
+                <th>Utilidad</th>
+                <th>Marketing</th>
+                <th>Costo de Meta al mes</th>
+              </tr>
+            </thead>
+            <tbody>
+              {ESCENARIOS.map((e) => (
+                <tr key={e.negocio}>
+                  <td>{e.negocio}</td>
+                  <td>{e.servicio.toLocaleString("en-US")}</td>
+                  <td>{e.utilidad.toLocaleString("en-US")}</td>
+                  <td>{e.marketing.toLocaleString("en-US")}</td>
+                  <td><strong>${costoMensualMXN(e).toLocaleString("en-US")} MXN</strong></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
 
-          <h3>📍 Restaurante con 800 visitas mensuales al sitio</h3>
-          <ul>
-            <li>Conversaciones de servicio iniciadas desde web: ~120 al mes (gratis, dentro de las 1,000 mensuales)</li>
-            <li>Notificaciones de pedido confirmado: ~150 al mes a $0.14 MXN = <strong>$21 MXN</strong></li>
-            <li>Recordatorios de reserva (utilidad): ~80 al mes a $0.14 MXN = <strong>$11 MXN</strong></li>
-            <li>Marketing (1 envío a 200 clientes): 1×200×$1.43 = <strong>$286 MXN</strong></li>
-            <li><strong>Total Meta: ~$318 MXN/mes</strong> + plan único INDEXA $699 MXN = <strong>$1,017 MXN totales</strong></li>
-          </ul>
-
-          <h3>🦷 Consultorio dental con agenda de citas</h3>
-          <ul>
-            <li>Conversaciones de servicio: ~60 al mes (gratis)</li>
-            <li>Recordatorios de cita 24h y 1h antes: ~400 al mes a $0.14 = <strong>$56 MXN</strong></li>
-            <li>Cero campañas marketing</li>
-            <li><strong>Total Meta: ~$56 MXN/mes</strong> + plan único INDEXA $699 = <strong>$755 MXN totales</strong></li>
-          </ul>
-
-          <h3>🛠️ Taller mecánico con sitio web pequeño</h3>
-          <ul>
-            <li>Conversaciones de servicio: ~40 al mes (gratis)</li>
-            <li>Notificaciones de orden lista: ~50 al mes = <strong>$7 MXN</strong></li>
-            <li><strong>Total Meta: ~$7 MXN/mes</strong> + plan único INDEXA $699 = <strong>$706 MXN totales</strong></li>
-          </ul>
-
-          <h2>Comparativa de proveedores en México (2026)</h2>
+          <h2>¿Me conviene la API directa o un proveedor?</h2>
           <p>
-            Estos son los 5 proveedores más usados para activar WhatsApp Business API si tu negocio está en México:
+            La tarifa de Meta es la misma. Lo que cambia es la mensualidad, el recargo por mensaje y cuánto tienes que
+            construir tú.
           </p>
         </article>
 
@@ -347,24 +357,20 @@ export default function GuiaWhatsAppBusinessAPIPrecio() {
               <thead>
                 <tr className="border-b-2 border-gray-200 bg-gray-50">
                   <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Proveedor</th>
-                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Setup</th>
-                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Mensualidad</th>
-                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Por conversación</th>
-                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Panel español</th>
-                  <th className="px-3 py-3 text-left font-bold text-emerald-600">Pros</th>
-                  <th className="px-3 py-3 text-left font-bold text-red-600">Contras</th>
+                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Costo fijo</th>
+                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Por mensaje</th>
+                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Conviene si…</th>
+                  <th className="px-3 py-3 text-left font-bold text-indexa-gray-dark">Considera</th>
                 </tr>
               </thead>
               <tbody>
                 {PROVIDERS.map((row) => (
                   <tr key={row.proveedor} className={`border-b border-gray-100 ${row.proveedor === "INDEXA" ? "bg-indexa-orange/5" : ""}`}>
                     <td className="px-3 py-3 font-bold text-indexa-gray-dark">{row.proveedor}</td>
-                    <td className="px-3 py-3 text-gray-700">{row.setup}</td>
-                    <td className="px-3 py-3 text-gray-700">{row.mensualidad}</td>
-                    <td className="px-3 py-3 text-gray-700">{row.conversacion}</td>
-                    <td className="px-3 py-3 text-gray-700">{row.panelEspañol}</td>
-                    <td className="px-3 py-3 text-gray-600">{row.pros}</td>
-                    <td className="px-3 py-3 text-gray-600">{row.contras}</td>
+                    <td className="px-3 py-3 text-gray-700">{row.costoFijo}</td>
+                    <td className="px-3 py-3 text-gray-700">{row.porMensaje}</td>
+                    <td className="px-3 py-3 text-gray-600">{row.conviene}</td>
+                    <td className="px-3 py-3 text-gray-600">{row.considera}</td>
                   </tr>
                 ))}
               </tbody>
@@ -402,14 +408,14 @@ export default function GuiaWhatsAppBusinessAPIPrecio() {
 
           <h3>Paso 5 — Conecta a tu sitio web y empieza a vender</h3>
           <p>
-            Pones el botón de WhatsApp en cada sección de tu web, agendas las primeras conversaciones desde tráfico orgánico y tu chatbot las contesta. Las primeras 1,000 conversaciones del mes son gratis si llegan desde tu sitio.
+            Pones el botón de WhatsApp en cada sección de tu web, agendas las primeras conversaciones desde tráfico orgánico y tu chatbot las contesta. Los primeros 1,000 mensajes de servicio del mes no se cobran.
           </p>
 
           <h2>Errores caros que las PYMES mexicanas cometen</h2>
 
           <h3>❌ Pagarle a una agencia $5,000 MXN/mes solo por &quot;manejar el WhatsApp&quot;</h3>
           <p>
-            Hay agencias que cobran fijo por hacer setup que la plataforma de INDEXA hace automático. Si te están cobrando más de $1,500 MXN/mes solo para el chat, te están vendiendo humo.
+            Hay agencias que cobran fijo por hacer setup que la plataforma de INDEXA hace automático. Pide que separen lo que cobra Meta de lo que cobra la agencia.
           </p>
 
           <h3>❌ Usar WhatsApp Business app + 5 celulares para 5 vendedores</h3>

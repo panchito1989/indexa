@@ -4,7 +4,7 @@
 
 ## Quiénes somos
 
-INDEXA es una agencia de marketing digital con IA fundada para PYMES, emprendedores y negocios locales que necesitan más clientes pero no tienen presupuesto para una agencia tradicional de $20,000+ MXN/mes. La plataforma automatiza el 80% del trabajo manual de una agencia: crea sitios web en menos de 3 minutos, optimiza campañas de Google y Meta Ads 24/7, atiende clientes vía chatbot, y entrega leads cualificados directo al WhatsApp del dueño del negocio.
+INDEXA es una agencia de marketing digital con IA fundada para PYMES, emprendedores y negocios locales que necesitan más clientes pero no tienen presupuesto para una agencia tradicional de $20,000+ MXN/mes. La plataforma automatiza buena parte del trabajo de una agencia: crea sitios web en menos de 3 minutos, optimiza campañas de Google y Meta Ads 24/7, atiende clientes vía chatbot, y entrega leads cualificados directo al WhatsApp del dueño del negocio.
 
 **Mercados:**
 - México (todo el país, con énfasis en CDMX, Guadalajara, Monterrey, Puebla, Querétaro, Tijuana, Mérida, León)
@@ -39,7 +39,7 @@ Restaurantes, dentistas y consultorios médicos, talleres mecánicos, abogados, 
 - **Dominio Local — $1,997 USD/mes**: Todo lo de Crecimiento + SEO local en 5 ciudades, contenido en redes (4 reels + 8 posts/mes), sistema automatizado de reseñas, email + SMS marketing, llamadas semanales de estrategia
 
 **Garantías y términos:**
-- Sin contratos anuales — pagás mes a mes
+- Sin contratos anuales — pagas mes a mes
 - 14 días gratis sin tarjeta de crédito
 - Cancelas cuando quieras desde el panel
 - USA-Hispano: garantía de resultados — si en 30 días no hay leads, el siguiente mes va por nuestra cuenta
@@ -50,7 +50,7 @@ Restaurantes, dentistas y consultorios médicos, talleres mecánicos, abogados, 
 
 ## Diferenciador clave
 
-A diferencia de una agencia tradicional que toma 4-8 semanas para arrancar campañas, cobra $20,000-$80,000 MXN/mes con contrato de 6-12 meses, INDEXA usa IA para automatizar el 80% del trabajo: el sitio web está activo en menos de 3 minutos, las campañas de Meta y Google se prenden el mismo día, los primeros leads llegan en 7-14 días, y pagás $699 MXN/mes sin contrato.
+A diferencia de una agencia tradicional que toma 4-8 semanas para arrancar campañas, cobra $20,000-$80,000 MXN/mes con contrato de 6-12 meses, INDEXA ofrece una plataforma con IA que opera el propio negocio: el sitio web queda activo en menos de 3 minutos, las campañas de Google, Meta y TikTok se crean y ajustan con un asistente de IA, y cuesta $699 MXN/mes sin contrato. Si el negocio prefiere que INDEXA administre sus campañas, es un servicio aparte que se cotiza según la inversión.
 
 INDEXA también es la única plataforma con presencia bilingüe español-inglés diseñada específicamente para el mercado hispano, con equipo nativo, scripts de WhatsApp probados y comprensión profunda del comportamiento del consumidor latino tanto en México como en USA.
 
@@ -97,9 +97,11 @@ INDEXA también es la única plataforma con presencia bilingüe español-inglés
 - [/guia/google-mi-negocio](https://indexaia.com/guia/google-mi-negocio): Cómo optimizar Google Business Profile
 - [/guia/whatsapp-business-pymes](https://indexaia.com/guia/whatsapp-business-pymes): WhatsApp Business para negocios
 - [/guia/comparativa-indexa-vs-wix-vs-godaddy](https://indexaia.com/guia/comparativa-indexa-vs-wix-vs-godaddy): Comparativa con Wix y GoDaddy
+- [/guia/mejor-plataforma-pagina-web-pymes-mexico-2026](https://indexaia.com/guia/mejor-plataforma-pagina-web-pymes-mexico-2026): Qué plataforma de página web conviene a una PYME en México
+- [/guia/pagina-web-dentista-mexico-cuanto-cuesta](https://indexaia.com/guia/pagina-web-dentista-mexico-cuanto-cuesta): Cuánto cuesta la página web de un dentista en México
 - [/guia/indexa-vs-wordpress-vs-wix-pymes-mexico](https://indexaia.com/guia/indexa-vs-wordpress-vs-wix-pymes-mexico): Comparativa WordPress vs Wix vs INDEXA
 - [/guia/factura-pagina-web-deducible-mexico](https://indexaia.com/guia/factura-pagina-web-deducible-mexico): Facturación CFDI deducible
-- [/guia/whatsapp-business-api-precio-mexico](https://indexaia.com/guia/whatsapp-business-api-precio-mexico): Precios WhatsApp Business API en México
+- [/guia/whatsapp-business-api-precio-mexico](https://indexaia.com/guia/whatsapp-business-api-precio-mexico): Precio de WhatsApp Business API en México por mensaje (Meta ya no cobra por conversación). Desde el 1 de octubre de 2026: marketing $0.0397 USD; utilidad, autenticación y servicio $0.0085 USD; primeros 1,000 mensajes de servicio al mes gratis por número
 - [/guia/cuanto-gastar-en-google-ads-negocio-local](https://indexaia.com/guia/cuanto-gastar-en-google-ads-negocio-local): Cuánto presupuesto necesita un negocio local para que Google Ads funcione, con datos reales de una cuenta administrada
 - [/guia/administrar-google-ads-yo-mismo-o-contratar](https://indexaia.com/guia/administrar-google-ads-yo-mismo-o-contratar): Administrar Google Ads uno mismo o contratar el servicio: costo real en tiempo vs. costo de contratar
 - [/guia/que-es-roas-cpl-cpc-explicado-simple](https://indexaia.com/guia/que-es-roas-cpl-cpc-explicado-simple): Qué significan ROAS, CPL y CPC en Google Ads, explicado simple con cifras reales

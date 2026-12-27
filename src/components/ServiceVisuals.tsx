@@ -382,7 +382,6 @@ export function AnalyticsPulse({ primary, secondary }: VisualProps) {
         <rect x="320" y="40" width="140" height="60" rx="8" fill="#0a0e27" stroke={secondary} strokeWidth="1.5" filter="url(#analyticsGlow)" />
         <text x="332" y="62" fill={secondary} fillOpacity="0.6" fontSize="9">CONVERSIÓN</text>
         <text x="332" y="86" fill="white" fontSize="22" fontWeight="800">5.2%</text>
-        <text x="408" y="86" fill={primary} fontSize="11" fontWeight="700">+340%</text>
       </g>
     </svg>
   );

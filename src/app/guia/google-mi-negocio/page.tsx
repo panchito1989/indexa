@@ -125,13 +125,12 @@ export default function GuiaGoogleMiNegocio() {
             nuevos cada mes.
           </p>
 
-          <h2>Datos que demuestran su importancia</h2>
+          <h2>¿Por qué importa tener el perfil completo?</h2>
           <ul>
-            <li><strong>97% de los consumidores</strong> buscan negocios locales en internet</li>
-            <li><strong>El 46% de las búsquedas en Google</strong> tienen intención local</li>
-            <li><strong>88% de los usuarios</strong> que buscan negocios locales en su celular visitan o llaman al negocio en las siguientes 24 horas</li>
-            <li>Negocios con perfil completo reciben <strong>7 veces más clics</strong> que los que no tienen</li>
-            <li>Las fotos en tu perfil generan <strong>42% más solicitudes de direcciones</strong> y 35% más clics a tu sitio web</li>
+            <li>Es <strong>gratis</strong> y puede mostrarte en Maps y en la búsqueda aunque no tengas página web</li>
+            <li>El cliente puede <strong>llamarte, pedir indicaciones o ver tu horario</strong> sin entrar a ningún sitio</li>
+            <li>Google usa esos datos para decidir si tu negocio es <strong>relevante</strong> para una búsqueda cercana</li>
+            <li>Las reseñas y fotos ayudan a la gente a <strong>elegir entre negocios parecidos</strong></li>
           </ul>
 
           <h2>Cómo crear tu Google Business Profile paso a paso</h2>
@@ -178,8 +177,7 @@ export default function GuiaGoogleMiNegocio() {
 
           <h3>1. Fotos de alta calidad (mínimo 10)</h3>
           <p>
-            Los perfiles con fotos reciben <strong>42% más solicitudes de direcciones</strong>.
-            Sube:
+            Las fotos muestran qué va a encontrar el cliente antes de ir. Sube:
           </p>
           <ul>
             <li>Foto de portada (la principal que ve todo mundo)</li>
@@ -262,7 +260,6 @@ export default function GuiaGoogleMiNegocio() {
             <li>Los datos estructurados Schema.org de tu sitio confirman tu información a Google</li>
             <li>Tu sitio web proporciona contenido detallado que tu ficha no puede (galería completa, servicios detallados, blog)</li>
             <li>El enlace a tu sitio web genera tráfico directo desde Google Maps</li>
-            <li>Negocios con ambos (perfil + web) reciben <strong>hasta 5x más visibilidad</strong></li>
           </ul>
           <p>
             Con <Link href="/">INDEXA</Link>, tu sitio web incluye automáticamente datos

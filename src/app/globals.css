@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 @theme inline {
   --color-indexa-blue: #002366;
@@ -106,3 +107,10 @@ html {
 }
 .animate-glow-pulse { animation: glow-pulse 3s ease-in-out infinite; }
 .animate-ticker { animation: ticker 40s linear infinite; }
+
+/* Tablas de las guías: en móvil se desplazan dentro de su caja en vez de cortarse. */
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}

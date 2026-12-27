@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { guiasAds } from "@/lib/guiasAdsData";
 
 const rawUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://indexaia.com";
 const SITE_URL = rawUrl.startsWith("http") ? rawUrl : `https://${rawUrl}`;
@@ -21,6 +22,15 @@ export const metadata: Metadata = {
 };
 
 const guias = [
+  // Cluster de Google Ads: sale del registro para que una guía nueva nunca quede huérfana.
+  ...guiasAds.map((g) => ({
+    slug: g.slug,
+    titulo: g.h1,
+    descripcion: g.seoDescription,
+    icono: "🎯",
+    tiempoLectura: "5 min",
+    categoria: "Google Ads",
+  })),
   {
     slug: "presencia-digital-pymes",
     titulo: "Guía Completa de Presencia Digital para PYMES",
@@ -106,7 +116,7 @@ const guias = [
     slug: "whatsapp-business-api-precio-mexico",
     titulo: "WhatsApp Business API: Precio en México 2026",
     descripcion:
-      "Cuánto cuesta de verdad activar WhatsApp Business API en México: tarifas oficiales de Meta, comparativa de proveedores y pasos para conectarla sin developer.",
+      "Cuánto cobra Meta por mensaje en México desde octubre de 2026, qué sigue siendo gratis y cuánto gastaría tu negocio al mes.",
     icono: "📱",
     tiempoLectura: "11 min",
     categoria: "Ventas",
@@ -127,6 +137,33 @@ const guias = [
       "Comparativa lado a lado para PYMES mexicanas en 2026. Costo total real, conversión, soporte español y operación. Sin marketing — datos.",
     icono: "⚔️",
     tiempoLectura: "13 min",
+    categoria: "Fundamentos",
+  },
+  {
+    slug: "comparativa-indexa-vs-wix-vs-godaddy",
+    titulo: "INDEXA vs Wix vs GoDaddy: Comparativa para PYMES",
+    descripcion:
+      "Precios en MXN, soporte en español, WhatsApp, anuncios integrados y SEO local, lado a lado.",
+    icono: "🔎",
+    tiempoLectura: "8 min",
+    categoria: "Fundamentos",
+  },
+  {
+    slug: "mejor-plataforma-pagina-web-pymes-mexico-2026",
+    titulo: "Mejor Plataforma para la Página Web de tu PYME en México",
+    descripcion:
+      "Qué plataforma conviene según tu negocio: precios en MXN, soporte en español, WhatsApp y SEO local.",
+    icono: "🏆",
+    tiempoLectura: "9 min",
+    categoria: "Fundamentos",
+  },
+  {
+    slug: "pagina-web-dentista-mexico-cuanto-cuesta",
+    titulo: "Cuánto Cuesta la Página Web de un Dentista en México",
+    descripcion:
+      "Precios en MXN para el sitio de un consultorio dental, qué debe incluir y cómo aparecer en Google Maps.",
+    icono: "🦷",
+    tiempoLectura: "7 min",
     categoria: "Fundamentos",
   },
 ];

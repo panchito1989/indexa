@@ -78,7 +78,7 @@ const faqJsonLd = {
       name: "¿Mi página web se verá bien en celulares?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí. Todos los sitios de INDEXA son 100% responsive, es decir, se adaptan automáticamente a cualquier dispositivo: celular, tablet o computadora. El 85% de las búsquedas locales en México se hacen desde el celular, por lo que esto es fundamental.",
+        text: "Sí. Todos los sitios de INDEXA son 100% responsive, es decir, se adaptan automáticamente a cualquier dispositivo: celular, tablet o computadora. Muchas búsquedas locales se hacen desde el celular, por lo que esto es fundamental.",
       },
     },
     {
@@ -203,7 +203,7 @@ export default function GuiaPreguntasFrecuentes() {
           <p>
             Sí. Todos los sitios son <strong>100% responsive</strong>. Se adaptan
             automáticamente a celular, tablet y computadora. Esto es crítico porque
-            el 85% de las búsquedas locales en México se hacen desde el celular.
+            muchas búsquedas locales se hacen desde el celular.
           </p>
 
           <h3>¿Puedo usar mi propio diseño o marca?</h3>

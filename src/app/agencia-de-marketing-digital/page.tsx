@@ -41,7 +41,7 @@ const faq = [
   {
     pregunta: "¿En qué se diferencia INDEXA de una agencia de marketing digital tradicional?",
     respuesta:
-      "Una agencia tradicional te asigna un equipo humano que toma 4–8 semanas en arrancar tus campañas, con honorarios de $15,000–$50,000 MXN/mes (agencia mediana) y contrato de 6–12 meses. INDEXA usa IA para automatizar el 80% del trabajo: tu sitio web está listo en 3 minutos, las campañas se optimizan solas 24/7 y el chatbot atiende a tus clientes mientras duermes. Pagas $699 MXN mes a mes (plan único, todo incluido) sin contrato y obtienes resultados desde la primera semana. Es como tener una agencia de marketing digital pero por una décima parte del costo.",
+      "Una agencia tradicional te asigna un equipo humano que toma 4–8 semanas en arrancar tus campañas, con honorarios de $15,000–$50,000 MXN/mes (agencia mediana) y contrato de 6–12 meses. INDEXA es una plataforma con IA que operas tú: tu sitio web está listo en 3 minutos, las campañas se optimizan solas 24/7 y el chatbot atiende a tus clientes mientras duermes. Pagas $699 MXN mes a mes (plan único, todo incluido) sin contrato y obtienes resultados desde la primera semana. Es como tener una agencia de marketing digital pero por una décima parte del costo.",
   },
   {
     pregunta: "¿INDEXA funciona para mi industria?",

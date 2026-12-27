@@ -41,7 +41,7 @@ const articleJsonLd = {
     logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
   },
   datePublished: "2026-04-20",
-  dateModified: "2026-05-01",
+  dateModified: "2026-12-27",
   mainEntityOfPage: `${SITE_URL}${PAGE_PATH}`,
   inLanguage: "es-MX",
 };
@@ -111,7 +111,7 @@ const faqJsonLd = {
       acceptedAnswer: {
         "@type": "Answer",
         text:
-          "Solo si tu WordPress no te está trayendo clientes. Si tienes un sitio que ya rankea bien y genera ventas, no muevas nada. Si tu sitio lleva años sin convertir y la operación te consume tiempo (actualizaciones, plugins rotos, sin chat funcional), migrar a INDEXA simplifica todo y suele mejorar conversión 3-5x por el copy y estructura optimizada.",
+          "Solo si tu WordPress no te está trayendo clientes. Si tienes un sitio que ya rankea bien y genera ventas, no muevas nada. Si tu sitio lleva años sin convertir y la operación te consume tiempo (actualizaciones, plugins rotos, sin chat funcional), migrar a INDEXA te quita ese mantenimiento de encima.",
       },
     },
   ],
@@ -191,10 +191,10 @@ export default function GuiaIndexaVsWordPressVsWix() {
               <span className="bg-gradient-to-r from-purple-300 to-pink-300 bg-clip-text text-transparent">Wix</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/65">
-              Comparativa lado a lado para una PYME mexicana en 2026. Costo real total, conversión, operación y soporte. Sin marketing, datos.
+              Comparativa lado a lado para una PYME mexicana en 2026. Costo total, operación y soporte. La hicimos nosotros, INDEXA, así que también decimos cuándo conviene otra opción.
             </p>
             <p className="mt-4 text-xs text-white/40">
-              Última actualización: 1 de mayo 2026 · Probadas las 3 plataformas con cuentas reales.
+              Última revisión: 27 de diciembre de 2026
             </p>
           </div>
         </section>
@@ -203,14 +203,14 @@ export default function GuiaIndexaVsWordPressVsWix() {
           <h2>Respuesta directa</h2>
           <p>
             <strong>Si eres una PYME mexicana sin equipo técnico y quieres clientes, no plataforma: INDEXA gana.</strong>
-            En 11 de 15 categorías relevantes para una PYME mexicana es el ganador, especialmente en tiempo de operación, soporte en español, WhatsApp integrado y SEO local.
+            {" "}En {COMPARE.filter((c) => c.ganador === "indexa").length} de las {COMPARE.length} categorías de la tabla es la mejor opción, especialmente en tiempo de operación, soporte en español, WhatsApp integrado y SEO local.
           </p>
           <p>
             <strong>WordPress gana</strong> en personalización absoluta, plugins, portabilidad y proyectos a la medida con presupuesto alto.
             <strong>Wix gana</strong> en libertad visual extrema para portafolios creativos.
           </p>
           <p>
-            La pregunta no es &quot;cuál es mejor en general&quot; — es <em>cuál te trae clientes a ti, en tu ciudad, con tu giro y tu tiempo disponible</em>. Y para 8 de 10 PYMES mexicanas, INDEXA es la respuesta operativa.
+            La pregunta no es &quot;cuál es mejor en general&quot; — es <em>cuál te trae clientes a ti, en tu ciudad, con tu giro y tu tiempo disponible</em>.
           </p>
 
           <h2>Tabla comparativa completa</h2>
@@ -241,7 +241,7 @@ export default function GuiaIndexaVsWordPressVsWix() {
             </tbody>
           </table>
           <p className="mt-3 text-xs text-gray-500">
-            Datos verificados en abril 2026. Las plataformas evolucionan; revisa el sitio oficial antes de contratar.
+            Precios de WordPress y Wix aproximados, de abril de 2026. Cambian seguido: revisa el sitio oficial antes de contratar.
           </p>
         </div>
 
@@ -280,7 +280,7 @@ export default function GuiaIndexaVsWordPressVsWix() {
 
           <h2>El costo real anual: análisis financiero</h2>
           <p>
-            Aquí desglosamos el costo total real (no el de propaganda) para una PYME típica mexicana en 2026:
+            Este es un desglose aproximado para una PYME mexicana, con precios de abril de 2026:
           </p>
 
           <h3>💰 INDEXA plan único (caso típico)</h3>
